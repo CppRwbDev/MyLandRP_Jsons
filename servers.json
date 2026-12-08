@@ -2,11 +2,11 @@
 	{
 		"ip": "188.127.241.74",
 		"port": 1106,
-		"name": "My Land RP"
+		"name": "Last Release"
 	},
 	{
-		"ip": "194.147.32.39",
-		"port": 7777,
-		"name": "px1 RP"
+		"ip": "188.127.241.74",
+		"port": 1106,
+		"name": "Beta test"
 	}
 ]
